@@ -1,1 +1,1 @@
-Welcome to the Brick-Game wiki!
+Welcome to the Classic Games Launcher wiki!
